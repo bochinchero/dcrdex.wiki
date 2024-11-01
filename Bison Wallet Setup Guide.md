@@ -24,7 +24,9 @@ bisonw-v1.0.0-manifest.txt.asc
 ``bisonw-desktop`` is the Desktop version of Bison Wallet. This version is a self-contained 
 application,  making it the preferred option for new users.
 
-### Windows
+
+<details>
+<summary><b>Windows</b></summary> 
 
 1. Download the Windows installer ``bisonw-desktop-windows-amd64-v1.0.0.msi``.
 
@@ -32,7 +34,9 @@ application,  making it the preferred option for new users.
 
 3. The installer adds a shortcut to Bison Wallet on your Start Menu.
 
-### macOS
+</details>
+<details>
+<summary><b>macOS</b></summary> 
 
 1. Download the ``bisonw-desktop-darwin-amd64-v1.0.0.dmg`` file.
 
@@ -41,7 +45,9 @@ application,  making it the preferred option for new users.
 3. Drag the ``bisonw-desktop.app`` file into the link to your Applications folder within the 
 disk image.
 
-### Linux (Debian/Ubuntu)
+</details>
+<details>
+<summary><b>Linux (Debian / Ubuntu)</b></summary> 
 
 1. Download the ```bisonw-desktop-linux-amd64-v1.0.0.deb``` file.
 
@@ -54,6 +60,8 @@ Once the installation has completed, `Bison Wallet Desktop` can be launched from
 the shortcut added to the Start/Application menu. A new window will appear once the 
 application starts. 
 
+</details>
+
 The [Setup Bison Wallet](#setup-bison-wallet) section of this wiki will guide you
 through the Bison Wallet quick configuration wizard.
 
@@ -63,7 +71,8 @@ through the Bison Wallet quick configuration wizard.
 optional parameters for more advanced users, a web browser is required to access the 
 graphical user interface (GUI).
 
-### Windows
+<details>
+<summary><b>Windows</b></summary> 
 
 1. Download the ``bisonw-windows-amd64-v1.0.0.zip`` file.
 
@@ -71,7 +80,9 @@ graphical user interface (GUI).
 
 3. The extracted files include an executable named ``bisonw``.
 
-### macOS
+</details>
+<details>
+<summary><b>macOS</b></summary> 
 
 1. Download the ``bisonw-darwin-amd64-v1.0.0.tar.gz`` file.
 
@@ -83,7 +94,9 @@ graphical user interface (GUI).
 
 5. Bison Wallet can then be launched from the terminal using the command ``./bisonw``.
 
-### Linux
+</details>
+<details>
+<summary><b>Linux</b></summary> 
 
 1. Download the ``bisonw-linux-amd64-v1.0.0.tar.gz`` file.
 
@@ -94,6 +107,8 @@ graphical user interface (GUI).
 4. Open a terminal in the extracted folder and run the command ``chmod u+x bisonw``.
 
 5. Bison Wallet can then be launched from the terminal using the command ``./bisonw``.
+
+</details>
 
 Once the installation has completed, `Bison Wallet CLI` can be launched from a terminal 
 using the command ``./bisonw`` from within the folder where it was extracted. Once initial 
@@ -205,9 +220,10 @@ to create, you can always create them later in the [Wallet](./Using%20BIson%20Wa
 The selected native wallets will be created and Bison Wallet will connect to the selected 
 DCRDEX server when you submit the form.
 
-_**Note:** If you encounter an error about not being able to connect to the selected DCRDEX 
+> [NOTE]
+> If you encounter an error about not being able to connect to the selected DCRDEX 
 server during the quick configuration, you can always manually add a DCRDEX server later through the settings
-panel._
+panel
 
 ## Backup Application Seed
 
@@ -217,13 +233,14 @@ used to restore your DCRDEX accounts and any native wallets - so keep it safe.
 
 <img src="./images/setup-guide/backup-app-seed.png" width="1200" alt="">
 
-_**Note:** If you skip this step now (not recommended), you can go to the Settings panel to
-retrieve your application seed later._
+> [NOTE]
+> If you skip this step now (not recommended), you can go to the Settings panel to
+retrieve your application seed later.
 
 <img src="./images/setup-guide/backup-app-seed-2.png" width="1200" alt="">
 
-
-This seed phrase is essentially the private key for your native wallets. 
+> [CAUTION]
+>This seed phrase is essentially the private key for your native wallets. 
 You will be able to use this seed phrase to restore your private keys, transaction history, 
 and balances using Bison Wallet on any computer. This ultimately means that anyone who knows your 
 seed can use it to restore your private keys, transaction history, and balances to Bison Wallet 
@@ -234,8 +251,8 @@ It cannot be recovered by anyone, including the Bison Wallet developers. It is r
 it down on paper and store that somewhere secure.  If you decide to keep it on your computer, 
 it would be best to keep it in an encrypted document (do not forget the password) in case the file 
 or your computer is stolen.
-
-_**DO NOT, UNDER ANY CIRCUMSTANCES, GIVE YOUR SEED TO ANYONE! 
+> 
+> _**DO NOT, UNDER ANY CIRCUMSTANCES, GIVE YOUR SEED TO ANYONE! 
 NOT EVEN BISON WALLET OR DECRED DEVELOPERS!**_
 
 ## Wallet Synchronization
@@ -322,9 +339,10 @@ top right of the markets tab.
 
 <img src="./images/setup-guide/bond-6.png" width="1200" alt="">
 
-It is recommended to export your DCRDEX account information whenever they are created since they are not 
+> [NOTE]
+> It is recommended to export your DCRDEX account information whenever they are created since they are not 
 automatically restored from just the application seed, refer to the 
-[Export DCRDEX Account](./Using%20BIson%20Wallet.md#export-dcrdex-account) section of this wiki for
+[Export DCRDEX Account](Using%20BIson%20Wallet.md#export-dcrdex-account) section of this wiki for
 more information.
 
 
