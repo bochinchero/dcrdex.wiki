@@ -5,12 +5,15 @@ _Last updated for Bison Wallet v1.0.0._
 
 The latest version of Bison Wallet can be downloaded from https://dex.decred.org.
 
-  
+<br>
+
 > [!NOTE]
 > We recommend you also verify that your download hash matches the hash 
 in the DCRDEX releases manifest. For detailed instructions, read about 
 [Verifying Binaries](https://docs.decred.org/advanced/verifying-binaries/)
  in the Decred Documentation.
+
+<br> 
 
 You will need to visit the [releases](https://github.com/decred/dcrdex/releases) page 
 to download the manifest and manifest signature:
@@ -221,11 +224,14 @@ to create, you can always create them later in the [Wallet](./Using%20BIson%20Wa
 The selected native wallets will be created and Bison Wallet will connect to the selected 
 DCRDEX server when you submit the form.
 
+<br>
   
 > [!NOTE]
 > If you encounter an error about not being able to connect to the selected DCRDEX 
 server during the quick configuration, you can always manually add a DCRDEX server later through the settings
 panel
+
+<br>
 
   
 ## Backup Application Seed
@@ -236,13 +242,19 @@ used to restore your DCRDEX accounts and any native wallets - so keep it safe.
 
 <img src="./images/setup-guide/backup-app-seed.png" width="1200" alt="">
 
+<br>
+
 > [!NOTE]
 > If you skip this step now (not recommended), you can go to the Settings panel to
 retrieve your application seed later.
 
+<br>
+
 <img src="./images/setup-guide/backup-app-seed-2.png" width="1200" alt="">
 
   
+<br>
+
 > [!CAUTION]
 >This seed phrase is essentially the private key for your native wallets. 
 You will be able to use this seed phrase to restore your private keys, transaction history, 
@@ -258,6 +270,8 @@ or your computer is stolen.
 > 
 > _**DO NOT, UNDER ANY CIRCUMSTANCES, GIVE YOUR SEED TO ANYONE! 
 NOT EVEN BISON WALLET OR DECRED DEVELOPERS!**_
+
+<br>
 
   
 ## Wallet Synchronization
@@ -344,12 +358,16 @@ top right of the markets tab.
 
 <img src="./images/setup-guide/bond-6.png" width="1200" alt="">
 
-  
+<br>
+
+
 > [!NOTE]
 > It is recommended to export your DCRDEX account information whenever they are created since they are not 
 automatically restored from just the application seed, refer to the 
 [Export DCRDEX Account](Using%20BIson%20Wallet.md#export-dcrdex-account) section of this wiki for
 more information.
+
+<br>
 
 
 ---
