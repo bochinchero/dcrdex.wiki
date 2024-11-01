@@ -5,6 +5,7 @@ _Last updated for Bison Wallet v1.0.0._
 
 The latest version of Bison Wallet can be downloaded from https://dex.decred.org.
 
+  
 > [!NOTE]
 > We recommend you also verify that your download hash matches the hash 
 in the DCRDEX releases manifest. For detailed instructions, read about 
@@ -220,11 +221,13 @@ to create, you can always create them later in the [Wallet](./Using%20BIson%20Wa
 The selected native wallets will be created and Bison Wallet will connect to the selected 
 DCRDEX server when you submit the form.
 
+  
 > [!NOTE]
 > If you encounter an error about not being able to connect to the selected DCRDEX 
 server during the quick configuration, you can always manually add a DCRDEX server later through the settings
 panel
 
+  
 ## Backup Application Seed
 
 Once the selected [native wallets](./Using%20BIson%20Wallet.md#native-wallet) have been created as part 
@@ -239,6 +242,7 @@ retrieve your application seed later.
 
 <img src="./images/setup-guide/backup-app-seed-2.png" width="1200" alt="">
 
+  
 > [!CAUTION]
 >This seed phrase is essentially the private key for your native wallets. 
 You will be able to use this seed phrase to restore your private keys, transaction history, 
@@ -255,6 +259,7 @@ or your computer is stolen.
 > _**DO NOT, UNDER ANY CIRCUMSTANCES, GIVE YOUR SEED TO ANYONE! 
 NOT EVEN BISON WALLET OR DECRED DEVELOPERS!**_
 
+  
 ## Wallet Synchronization
 
 After the [Quick Configuration](#quick-configuration) wizard has been completed, the 
@@ -339,6 +344,7 @@ top right of the markets tab.
 
 <img src="./images/setup-guide/bond-6.png" width="1200" alt="">
 
+  
 > [!NOTE]
 > It is recommended to export your DCRDEX account information whenever they are created since they are not 
 automatically restored from just the application seed, refer to the 
