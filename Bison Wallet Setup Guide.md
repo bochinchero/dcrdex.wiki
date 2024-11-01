@@ -194,7 +194,10 @@ Open `127.0.0.1:5758` in any browser, note that if the mapped address/port is di
 than above, this address may change. The [Setup Bison Wallet](#setup-bison-wallet) section of this 
 wiki will guide you through the Bison Wallet quick configuration wizard.
 
+<br>
+
 ---
+
 # Setup Bison Wallet
 
 Opening Bison Wallet for the first time will display the following prompt:
@@ -214,6 +217,8 @@ in the `Restoration Seed` button and entering the seed backup phrase in the 12 w
 If you have previously exported DCRDEX accounts that you wish to restore, refer to the
 [Import DCRDEX Accounts](./Using%20BIson%20Wallet.md#import-dcrdex-account) section of this wiki.
 
+<br>
+
 ## Quick Configuration
 
 The Quick Configuration wizard lets you select which [native wallets](./Using%20BIson%20Wallet.md#native-wallet) 
@@ -225,6 +230,8 @@ The selected native wallets will be created and Bison Wallet will connect to the
 DCRDEX server when you submit the form.
 
 <br>
+<br>
+
   
 > [!NOTE]
 > If you encounter an error about not being able to connect to the selected DCRDEX 
@@ -243,6 +250,8 @@ used to restore your DCRDEX accounts and any native wallets - so keep it safe.
 <img src="./images/setup-guide/backup-app-seed.png" width="1200" alt="">
 
 <br>
+<br>
+
 
 > [!NOTE]
 > If you skip this step now (not recommended), you can go to the Settings panel to
@@ -254,6 +263,8 @@ retrieve your application seed later.
 
   
 <br>
+<br>
+
 
 > [!CAUTION]
 >This seed phrase is essentially the private key for your native wallets. 
@@ -359,7 +370,7 @@ top right of the markets tab.
 <img src="./images/setup-guide/bond-6.png" width="1200" alt="">
 
 <br>
-
+<br>
 
 > [!NOTE]
 > It is recommended to export your DCRDEX account information whenever they are created since they are not 
