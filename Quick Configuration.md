@@ -11,7 +11,7 @@ _Last updated for Bison Wallet v1.0.0._
 
 Opening Bison Wallet for the first time will display the following prompt:
 
-<img src="./images/setup-guide/new-password.png" width="1200" alt="" padding="100px">
+<img src="./images/setup-guide/new-password.png" width="1200" alt="">
 
 Setting your new client application password and clicking `Submit` will generate a new wallet. 
 You will use this password to perform all future security-sensitive client operations.
@@ -108,6 +108,6 @@ After the [Quick Configuration](#quick-configuration) wizard has been completed,
 
 ---
 
-Next Section: [Using Bison Wallet]()
+Next Section: [Creating a DCRDEX Server Account](Creating%20a%20DCRDEX%20Server%20Account)
 
 [⤴  Back to Top](#top)
