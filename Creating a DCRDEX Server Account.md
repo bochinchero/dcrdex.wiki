@@ -18,11 +18,14 @@ The available markets on the connected DCRDEX servers are listed on the left sid
 An account can be created with the respective server by clicking the `Create Account` button
 on the top right of the screen. 
 
+
 <br>
 <img src="./images/setup-guide/trade-2.png" width="1200" alt="">
 
+
 <br>
 This will open the `Select Bond Asset` prompt.
+
 
 <br>
 <img src="./images/setup-guide/bond-1.png" width="1200" alt="">
@@ -59,6 +62,7 @@ Trading limits are also increased as you establish
 [reputation](./Using%20BIson%20Wallet.md#reputation-score) by engaging 
 in normal trading activity and successfully completing matches.
 
+
 <br>
 <img src="./images/setup-guide/bond-2.png" width="1200" alt="">
 
@@ -76,12 +80,14 @@ For example, you can send yourself 5 DCR and only the required amount
 with an equivalent amount plus fees in reserves. The remainder goes to your available balance, 
 which can then be traded, sent, or simply held in the wallet.
 
+
 <br>
 <img src="./images/setup-guide/bond-3.png" width="1200" alt="">
 
 <br>
 Once the wallet has synchronized and sufficient funds are available, a prompt will appear
 to confirm the selected bond options.
+
 
 <br>
 <img src="./images/setup-guide/bond-4.png" width="1200" alt="">
@@ -94,6 +100,7 @@ The trade view will be displayed once the form has been submitted. The status of
 bond transaction will be indicated on the top right. The number of required confirmations will vary 
 depending on the selected bond asset.
 
+
 <br>
 <img src="./images/setup-guide/bond-5.png" width="1200" alt="">
 
@@ -101,14 +108,14 @@ depending on the selected bond asset.
 Once the bond transaction has been confirmed, the order submission section will be visible in the
 top right of the markets tab.
 
+
 <br>
 <img src="./images/setup-guide/bond-6.png" width="1200" alt="">
 
 <br>
 
-> [!CRITICAL]
-> It is recommended to export your DCRDEX account information whenever they are created since they are not 
-automatically restored from just the application seed, refer to the 
+It is recommended to export your DCRDEX account information whenever they are created since your bonds
+are not automatically restored from just the application seed, refer to the 
 [Export DCRDEX Account](Using%20BIson%20Wallet.md#export-dcrdex-account) section of this wiki for
 more information.
 
