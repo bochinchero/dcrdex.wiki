@@ -5,9 +5,9 @@
   - [Tatanka Mesh](Home#tatanka-mesh)
   - [Project History](Home#project-history)
 - [Setup Guide](Setup%20Guide)
-  - [Download and Install](Download%20and%20Install)
-  - [Quick Configuration](Quick%20Configuration)
-  - [Creating a DCRDEX Sever Account](Creating%20a%20DCRDEX%20Server%20Account)
-    - [Fidelity Bonds](Creating%20a%20DCRDEX%20Server%20Account#fidelity-bonds)
+  - [Download and Install](Setup%20Guide%20-%20Download%20and%20Install)
+  - [Quick Configuration](Setup%20Guide%20-%20Quick%20Configuration)
+  - [Creating a DCRDEX Sever Account](Setup%20Guide%20-%20Creating%20a%20DCRDEX%20Server%20Account)
+    - [Fidelity Bonds](Setup%20Guide%20-%20Creating%20a%20DCRDEX%20Server%20Account#fidelity-bonds)
 - **Using Bison Wallet**
   - [Header]()

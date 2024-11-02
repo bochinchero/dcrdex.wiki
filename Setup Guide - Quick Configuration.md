@@ -7,6 +7,8 @@ _Last updated for Bison Wallet v1.0.0._
 - [Backup Application Seed](#backup-application-seed)
 - [Wallet Synchronization](#wallet-synchronization)
 
+This guide assumes you have already downloaded and installed Bison Wallet.
+
 # New Password
 
 Opening Bison Wallet for the first time will display the following prompt:
