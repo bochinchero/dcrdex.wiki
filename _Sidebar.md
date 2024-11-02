@@ -4,9 +4,10 @@
   - [What is DCRDEX?](Home#what-is-dcrdex)
   - [Tatanka Mesh](Home#tatanka-mesh)
   - [Project History](Home#project-history)
-- **Setup Guide**
+- [Setup Guide](Setup%20Guide.md)
   - [Download and Install](Download%20and%20Install)
   - [Quick Configuration](Quick%20Configuration)
   - [Creating a DCRDEX Sever Account](Creating%20a%20DCRDEX%20Server%20Account)
+    - [Fidelity Bonds](Creating%20a%20DCRDEX%20Server%20Account#fidelity-bonds)
 - **Using Bison Wallet**
   - [Header]()
