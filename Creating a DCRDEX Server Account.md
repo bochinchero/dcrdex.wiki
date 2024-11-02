@@ -1,12 +1,12 @@
 _Last updated for Bison Wallet v1.0.0._
 <a id="top"/>
 
-- [Creating a DCRDEX Server Account](#creating-a-dcrdex-server-account)
+- [Create Account](#create-accountt)
 - [Fidelity Bonds](#fidelity-bonds)
     - [Pre-paid Bonds](#pre-paid-bonds)
 - [Bond Submission](#bond-submission)
 
-# Creating a DCRDEX Server Account
+# Create Account
 
 Clicking the `Trade` button in the header will navigate to the [Trade](./Using%20BIson%20Wallet.md#trade) view.
 The available markets on the connected DCRDEX servers are listed on the left side of the screen.
