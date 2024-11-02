@@ -23,7 +23,7 @@ in the `Restoration Seed` button and entering the seed backup phrase in the 12 w
 
 <img src="./images/setup-guide/restore-seed.png" width="1200" alt="">
 
-<br>
+
 If you have previously exported DCRDEX accounts that you wish to restore, refer to the
 [Import DCRDEX Accounts](./Using%20BIson%20Wallet.md#import-dcrdex-account) section of this wiki.
 
@@ -33,14 +33,14 @@ If you have previously exported DCRDEX accounts that you wish to restore, refer 
 The Quick Configuration wizard lets you select which [native wallets](./Using%20BIson%20Wallet.md#native-wallet) 
 to create, you can always create them later in the [Wallet](./Using%20BIson%20Wallet.md#wallet) tab.
 
-<br>
+
 <img src="./images/setup-guide/quick-configuration.png" width="1200" alt="" >
 
-<br>
+
 The selected native wallets will be created and Bison Wallet will connect to the selected 
 DCRDEX server when you submit the form.
 
-<br>
+
 
 > [!NOTE]
 > If you encounter an error about not being able to connect to the selected DCRDEX 
@@ -54,28 +54,28 @@ Once the selected [native wallets](./Using%20BIson%20Wallet.md#native-wallet) ha
 of the Quick Configuration wizard, a prompt will appear to backup your application seed. This seed is 
 used to restore your DCRDEX accounts and any native wallets - so keep it safe. 
 
-<br>
+
 <img src="./images/setup-guide/backup-app-seed.png" width="1200" alt="">
 
-<br>
+
 
 Clicking `Backup Now` will reveal the seed in a 12-word format, you can also skip thi sstep.
 
-<br>
+
 
 > [!NOTE]
 > If you skip this step now (not recommended), you can go to the Settings panel to
 retrieve your application seed later.
 
-<br>
+
 <img src="./images/setup-guide/backup-app-seed-2.png" width="1200" alt="">
 
-<br>
+
 
 Click `Done` once you have backed up your seed.
 
 
-<br>
+
 
 > [!CAUTION]
 >This seed phrase is essentially the private key for your native wallets. 
@@ -94,7 +94,7 @@ or your computer is stolen.
 > _**DO NOT, UNDER ANY CIRCUMSTANCES, GIVE YOUR SEED TO ANYONE! 
 NOT EVEN BISON WALLET OR DECRED DEVELOPERS!**_
 
-<br>
+
 
   
 # Wallet Synchronization
@@ -103,7 +103,7 @@ After the [Quick Configuration](#quick-configuration) wizard has been completed,
 [Wallet](./Using%20BIson%20Wallet.md#wallet) view will be displayed, the Block Synch indicator 
  on each wallet shows the progress as each blockchain is synchronized.
 
-<br>
+
 <img src="./images/setup-guide/wallets-1.png" width="1200" alt="">
 
 ---

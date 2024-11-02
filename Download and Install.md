@@ -70,8 +70,8 @@ application starts.
 
 </details>
 
-The [Setup Bison Wallet](#setup-bison-wallet) section of this wiki will guide you
-through the Bison Wallet quick configuration wizard.
+The [Quick Configuration](Quick-Configuration) section of this wiki will guide you
+through the Bison Wallet setup.
 
 # Bison Wallet CLI
 
@@ -129,8 +129,8 @@ configuration has completed, the following message will appear in the terminal:
 
 ```
 Open any web browser to the link shown by the application. 
-The [Setup Bison Wallet](#setup-bison-wallet) section of this wiki will guide you
-through the Bison Wallet quick configuration wizard.
+The [Quick Configuration](Quick-Configuration) section of this wiki will guide you
+through the Bison Wallet setup.
 
 
 # Building from Source
@@ -170,8 +170,8 @@ in the terminal:
 
 ```
 4.Open any web browser to the link shown in the terminal. 
-The [Setup Bison Wallet](#setup-bison-wallet) section of this wiki will guide you
-through the Bison Wallet quick configuration wizard.
+The [Quick Configuration](Quick-Configuration) section of this wiki will guide you
+through the Bison Wallet setup.
 
 # Docker
 
@@ -194,8 +194,8 @@ docker run -d --rm -p 127.0.0.1:5758:5758 -v dcrdex_data:/root/.bisonw user/dcrd
 ```
 
 Open `127.0.0.1:5758` in any browser, note that if the mapped address/port is different 
-than above, this address may change. The [Setup Bison Wallet](#setup-bison-wallet) section of this 
-wiki will guide you through the Bison Wallet quick configuration wizard.
+than above, this address may change. The [Quick Configuration](Quick-Configuration) section of this 
+wiki will guide you through the Bison Wallet setup.
 
 ---
 
