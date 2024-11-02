@@ -12,14 +12,12 @@ _Last updated for Bison Wallet v1.0.0._
 # Download
 
 The latest version of Bison Wallet can be downloaded from https://dex.decred.org.
-<br>
 
 > [!NOTE]
 > We recommend you also verify that your download hash matches the hash 
 in the DCRDEX releases manifest. For detailed instructions, read about 
 [Verifying Binaries](https://docs.decred.org/advanced/verifying-binaries/)
  in the Decred Documentation.
-<br> 
 
 You will need to visit the [releases](https://github.com/decred/dcrdex/releases) page 
 to download the manifest and manifest signature:
