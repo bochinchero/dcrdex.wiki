@@ -8,23 +8,23 @@ _Last updated for Bison Wallet v1.0.0._
     - [Native Wallet](#native-wallet)
     - [External Wallet](#external-wallet)
       - [Full Node](#full-node)
-      - [Electrum](#electrum)
+    - [Electrum](#electrum)
 - [Wallet Details](#wallet-details)
   - [Receive](#receive)
   - [Send](#send)
   - [Wallet Settings](#wallet-settings)
-    - [Common Parameters](#common-parameters)
-    - [External Wallet Parameters](#external-wallet-parameters)
-    - [Wallet Settings Functions](#wallet-settings-functions)
+  - [Common Parameters](#common-parameters)
+  - [External Wallet Parameters](#external-wallet-parameters)
+  - [Wallet Settings Functions](#wallet-settings-functions)
 - [Fee Status](#fee-status)
 - [Transaction History](#transaction-history)
 - [Asset Markets](#asset-markets)
 - [Recent Activity](#recent-activity)
 - [Asset-Specific Features](#asset-specific-features)
   - [Decred](#decred)
-    - [Privacy](#privacy)
-    - [Staking](#staking)
-    - [Voting Preferences](#voting-preferences)
+  - [Privacy](#privacy)
+  - [Staking](#staking)
+  - [Voting Preferences](#voting-preferences)
 - [RPC Providers for EVM-Compatible Networks](#rpc-providers-for-evm-compatible-networks)
   - [RPC Provider Considerations](#rpc-provider-considerations)
   - [Custom RPC Provider List (partial)](#custom-rpc-provider-list-partial)
@@ -143,24 +143,24 @@ Some manual configuration of the Electrum wallet's RPC server is also necessary,
 
 From the menu bar in the Electrum wallet, click ``View > Show Console`` and enter the following commands, 
 replacing the values as required:
-```c
+
+```py
 setconfig('rpcuser','<Username>')
 setconfig('rpcpassword','<Password>')
-setconfig('rpcport','<Port Number>')
+setconfig('rpcport','<Port Number>') 
 setconfig('rpchost','<Address>')
 ```
-Once the values have been set, shutdown and restart Electrum.
-When configuring your wallet in Bison Wallet:
+Once the values have been set, shutdown and restart Electrum. In the Bison Wallet dialog, enter the following
+values:
 
 * **JSON-RPC Username:** value entered for rpcuser.
 * **JSON-RPC Password:** value entered for rpcpassword.
-* **JSON-RPC Host:** value entered for rpchost.
 * **JSON-RPC Port:** value entered for rpcport
 * **Wallet Password:** the passphrase for unlocking the external wallet, leave blank if it's not encrypted.
 
 > [!NOTE]
-> By default, Bison Wallet is set up for **default_wallet** in Electrum - this can be modified 
-in the Wallet File field under `show additional settings`.
+> By default, Bison Wallet is set up for ``default_wallet`` as the wallet name and ``localhost`` as the rpchost for 
+> Electrum - this can be modified in the ``Wallet File`` and ``JSON-RPC Host`` fields under ``show additional settings``.
 
 The wallet status will be indicated in the [Wallet Details](#wallet-details) section once the wallet has been
 correctly configured.
