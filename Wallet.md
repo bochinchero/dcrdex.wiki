@@ -141,22 +141,25 @@ purposes. Some steps may differ depending on the asset.
 Some manual configuration of the Electrum wallet's RPC server is also necessary, this can be done via 
 [CLI](https://electrum.readthedocs.io/en/latest/jsonrpc.html) or, using the console in the GUI:
 
-1. From the menu bar, click View > Show Console.
-2. Enter the following commands, replacing the values as required:
-   1. Type ``setconfig('rpcuser','<Username>')``, and press Enter. 
-   The entered value will be the JSON-RPC Username in Bison Wallet. 
-   2. Type ``setconfig('rpcpassword','<Password>')``, and press Enter. 
-   The entered value will be the JSON-RPC Password in Bison Wallet. 
-   3. Type ``setconfig('rpcport','<Port Number>')``, and press Enter. 
-   The entered value will be the JSON-RPC Port in Bison Wallet. 
-   4. Type ``setconfig('rpchost','<Address>')``, and press Enter - use `127.0.0.1` for localhost. 
-   By default, Bison Wallet is set up for Electrum wallets running in localhost - this can be modified 
-   in the JSON-RPC Address field under `show additional settings`.
-3. Restart Electrum.
-4. Enter the Electrum Wallet Password in Bison Wallet.
-5. Click **Add**.
+From the menu bar in the Electrum wallet, click ``View > Show Console`` and enter the following commands, 
+replacing the values as required:
+```c
+setconfig('rpcuser','<Username>')
+setconfig('rpcpassword','<Password>')
+setconfig('rpcport','<Port Number>')
+setconfig('rpchost','<Address>')
+```
+Once the values have been set, shutdown and restart Electrum.
+When configuring your wallet in Bison Wallet:
 
-**Note:** By default, Bison Wallet is set up for **default_wallet** in Electrum - this can be modified 
+* **JSON-RPC Username:** value entered for rpcuser.
+* **JSON-RPC Password:** value entered for rpcpassword.
+* **JSON-RPC Host:** value entered for rpchost.
+* **JSON-RPC Port:** value entered for rpcport
+* **Wallet Password:** the passphrase for unlocking the external wallet, leave blank if it's not encrypted.
+
+> [!NOTE]
+> By default, Bison Wallet is set up for **default_wallet** in Electrum - this can be modified 
 in the Wallet File field under `show additional settings`.
 
 The wallet status will be indicated in the [Wallet Details](#wallet-details) section once the wallet has been
@@ -483,5 +486,9 @@ be mined more promptly, this is not desirable.
 Some providers allow you to sign in with a web3 wallet (e.g. MetaMask) to create
 a personal API key and access a dashboard. This may be preferable to creating an
 account with an email address.
+
+---
+
+Next Section: [Trade](Trade)
 
 [⤴  Back to Top](#top)
