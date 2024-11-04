@@ -18,14 +18,6 @@ _Last updated for Bison Wallet v1.0.0._
 This page is part of the [Using Bison Wallet](Using-Bison-Wallet) guide, it assumes you have already 
 set up a Bison Wallet using the [Getting Started Guide](Getting-Started).
 
-The ``Trade`` view offers a familiar exchange experience, the view is divided into the
-following sections:
-
-* [Markets](#markets)
-* [Order Book](#order-book)
-* [Candle & Depth Charts](#candle--depth-charts)
-* [Order Panel](#order-panel)
-
 # Markets
 
 The markets available on the connected DEX servers are listed on the left side of the screen, along with
