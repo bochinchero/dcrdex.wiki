@@ -1,6 +1,5 @@
 <a id="top"/>
 
-
 _Last updated for Bison Wallet v1.0.0._
 
 **Contents**
@@ -13,7 +12,6 @@ _Last updated for Bison Wallet v1.0.0._
 
 
 ---
-
 
 Account Management is located in the `Registered Dexes` section of the 
 [Settings Panel](#settings-panel).

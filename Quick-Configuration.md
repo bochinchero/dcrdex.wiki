@@ -1,5 +1,8 @@
-_Last updated for Bison Wallet v1.0.0._
 <a id="top"/>
+
+_Last updated for Bison Wallet v1.0.0._
+
+**Contents**
 
 - [New Password](#new-password)
 - [Restore Existing Seed](#restore-existing-seed)
@@ -7,7 +10,7 @@ _Last updated for Bison Wallet v1.0.0._
 - [Backup Application Seed](#backup-application-seed)
 - [Wallet Synchronization](#wallet-synchronization)
 
-This guide assumes you have already downloaded and installed Bison Wallet.
+This guide assumes you have already [downloaded and installed](Download-and-Install) Bison Wallet.
 
 # New Password
 

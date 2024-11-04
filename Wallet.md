@@ -1,5 +1,6 @@
-_Last updated for Bison Wallet v1.0.0._
 <a id="top"/>
+
+_Last updated for Bison Wallet v1.0.0._
 
 **Contents**
 

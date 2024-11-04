@@ -11,7 +11,7 @@
     - [Fidelity Bonds](Creating-a-DCRDEX-Server-Account#fidelity-bonds)
 - [Using Bison Wallet](Using-BIson-Wallet)
   - [Header](Header)
-    - [Notifications Panel](Header##notifications-panel)
+    - [Notifications Panel](Header#notifications-panel)
     - [Language switching](Header#language-switching)
     - [Settings Panel](Header#settings-panel)
   - [Wallet](Wallet)
@@ -59,3 +59,4 @@
       - [Recovery](Troubleshooting-Problems#recovery)
       - [Forced Rescan](Troubleshooting-Problems#forced-rescan)
       - [Full Reinitialize](Troubleshooting-Problems#full-reinitialize)
+  - [Development & Contributing](Development-and-Contributing)

@@ -67,7 +67,6 @@ You can also view your application seed, change your passphrase and
 <img src="./images/using-bison-wallet/settings-panel.png" width="400" alt="">
 
 
-
 ---
 
 Next Section: [Wallet](Wallet)

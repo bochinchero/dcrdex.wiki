@@ -1,3 +1,5 @@
+<a id="top"/>
+
 <img src="./images/logo_wide_v2.svg" alt="DCRDEX" width="456">
 
 ---
@@ -5,10 +7,10 @@
 This wiki provides documentation for Bison Wallet and DCRDEX users and developers.
 
 For a step-by-step guide of the download, installation and configuration of Bison Wallet,
-see the [Getting Started](Getting-Started.md) section.
+see the [Getting Started](Getting-Started) section.
 
 If you're a developer and interested in contributing, jump to the
-the [Development](./Development.md) section.
+the [Development and Contributing](Development-and-Contributing) section.
 
 
 # What is Bison Wallet?
@@ -130,3 +132,7 @@ DCRDEX development started in 2019 and has been fully funded by the Decred treas
 | 2024-04 | [DCRDEX Monero Stage 1](https://proposals.decred.org/record/fa0ea64) proposal approved.                                 |
 | 2024-09 | [DCRDEX v1.0.0](https://github.com/decred/dcrdex/releases/tag/v0.6.0) release.                                          |
 | 2024-10 | [DCRDEX Development Phase 5.5](https://proposals.decred.org/record/0d23788) proposal approved.                          |
+
+---
+
+[⤴ Back to Top](#top)

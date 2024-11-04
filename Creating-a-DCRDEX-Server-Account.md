@@ -1,10 +1,16 @@
-_Last updated for Bison Wallet v1.0.0._
 <a id="top"/>
+
+_Last updated for Bison Wallet v1.0.0._
+
+**Contents**
 
 - [Create Account](#create-account)
 - [Fidelity Bonds](#fidelity-bonds)
     - [Pre-paid Bonds](#pre-paid-bonds)
 - [Bond Submission](#bond-submission)
+
+This guide assumes you have already [downloaded and installed](Download-and-Install) Bison Wallet,
+and ran the [Quick Configuration](Quick-Configuration).
 
 # Create Account
 
