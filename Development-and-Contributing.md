@@ -2,6 +2,7 @@
 
 
 - [Contribution Guide](Contribution-Guide)
+- [DCRDEX Specification](https://github.com/decred/dcrdex/blob/master/spec/README.mediawiki)
 - [Integrating New Assets](Integrating-New-Assets)
 - [Simnet Testing](Simnet-Testing)
 - [Testnet Testing](Testnet-Testing)
