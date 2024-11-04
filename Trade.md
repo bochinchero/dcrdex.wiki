@@ -12,8 +12,8 @@ _Last updated for Bison Wallet v1.0.0._
   - [Recent Matches](#recent-matches)
 
 
-This page is part of the [Using Bison Wallet](Using%20Bison%Wallet) guide, it assumes you have already 
-set up a Bison Wallet using the [Getting Started Guide](Getting%20Started).
+This page is part of the [Using Bison Wallet](Using-Bison%Wallet) guide, it assumes you have already 
+set up a Bison Wallet using the [Getting Started Guide](Getting-Started).
 
 The ``Trade`` view offers a familiar exchange experience, the view is divided into the
 following sections:
@@ -57,7 +57,7 @@ The Submit Order section is located at the top of the order panel.
 <img src="./images/using-bison-wallet/trade-submitOrder.png" width="1200" alt="">
 
 Read more about order types, how to place an order and trade settlement process
-in the [Order Management](Order%20Management) section of this wiki.
+in the [Order Management](Order-Management) section of this wiki.
 
 ## Trading Tier
 
@@ -75,7 +75,7 @@ In markets with low-fee assets, lot sizes may be very small, resulting in a larg
 Conversely, markets with high-fee assets generally have larger lot sizes, where a smaller parcel 
 size may be more appropriate.
 * **Trading Tier:** Reflects your account's current actual trading tier with the DCRDEX server,
-determined based on your active [bonds](./Bison%20Wallet%20Setup%20Guide.md#fidelity-bonds) 
+determined based on your active [bonds](./Bison-Wallet-Setup-Guide.md#fidelity-bonds) 
 and [reputation score](#reputation-score).
 When your trading tier falls below 1, your booked orders will be revoked.
 * **Trading Limits:** The maximum number of lots you can trade in the selected market, 
@@ -128,6 +128,6 @@ indicating the rate and quantity of each match.
 
 ---
 
-Next Section: [Order Management](Order%20Management)
+Next Section: [Order Management](Order-Management)
 
 [⤴  Back to Top](#top)

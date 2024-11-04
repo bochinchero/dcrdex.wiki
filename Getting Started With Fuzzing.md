@@ -156,4 +156,4 @@ To convert seed corpus from another file or directory to Go fuzzing corpus forma
 - [Go Fuzz Official Tutorial](https://go.dev/doc/tutorial/fuzz)
 - [Go Fuzz Design Draft](https://go.googlesource.com/proposal/+/master/design/draft-fuzzing.md)
 - [A Good Fuzz Target](https://github.com/google/fuzzing/blob/master/docs/good-fuzz-target.md)
-- [Glossary](https://go.dev/doc/fuzz/#Glossary:~:text=Proposal-,Glossary,-corpus%20entry%3A)
+- [Glossary](https://go.dev/doc/fuzz/#Glossary:~:text=Proposal-,Glossary,-corpus-entry%3A)

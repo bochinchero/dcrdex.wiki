@@ -75,7 +75,7 @@ Next Section: [Header](#header)
 [⤴  Back to Top](#top)
 
 This guide assumes you have already set up a Bison Wallet using the 
-[Bison Wallet Setup Guide](./Bison%20Wallet%20Setup%20Guide.md).
+[Bison Wallet Setup Guide](./Bison-Wallet-Setup-Guide.md).
 
 # Header
 
@@ -119,7 +119,7 @@ icon in the top-right of each asset.
 ### Creating a New Wallet
 
 If you wish to create additional wallets beyond those set up during the 
-[Quick Configuration](./Bison%20Wallet%20Setup%20Guide.md#quick-configuration), click the desired
+[Quick Configuration](./Bison-Wallet-Setup-Guide.md#quick-configuration), click the desired
 asset and click on the `Create Wallet` button. 
 
 <img src="./images/using-bison-wallet/wallets-create.png" width="1200" alt="">
@@ -620,7 +620,7 @@ In markets with low-fee assets, lot sizes may be very small, resulting in a larg
 Conversely, markets with high-fee assets generally have larger lot sizes, where a smaller parcel 
 size may be more appropriate.
 * **Trading Tier:** Reflects your account's current actual trading tier with the DCRDEX server,
-determined based on your active [bonds](./Bison%20Wallet%20Setup%20Guide.md#fidelity-bonds) 
+determined based on your active [bonds](./Bison-Wallet-Setup-Guide.md#fidelity-bonds) 
 and [reputation score](#reputation-score).
 When your trading tier falls below 1, your booked orders will be revoked.
 * **Trading Limits:** The maximum number of lots you can trade in the selected market, 

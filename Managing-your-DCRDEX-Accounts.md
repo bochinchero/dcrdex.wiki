@@ -31,7 +31,7 @@ In this example, it will be `dex.decred.org:7232 ⚙️`
 * **Target Tier:**  This is the target account tier you wish to maintain. 
 This is set to zero when **Auto Renew** is disabled.
 * **Actual Tier:** Reflects your account's current actual trading tier with the DCRDEX server,
-determined based on your active [bonds](./Bison%20Wallet%20Setup%20Guide.md#fidelity-bonds) 
+determined based on your active [bonds](./Bison-Wallet-Setup-Guide.md#fidelity-bonds) 
 and [reputation](#reputation-score) score.
 * **Penalties:** the number of tiers that are currently revoked due to low user score.
 * **Bonds Pending Refund:** expired bonds that are pending a refund transaction.
@@ -49,7 +49,7 @@ in normal trading activity and successfully completing matches.
 <img src="./images/using-bison-wallet/settings-changeTier.png" width="400" alt="">
 
 Increasing your tier will require locking additional funds in a
-[fidelity bond](./Bison%20Wallet%20Setup%20Guide.md#fidelity-bonds), while lowering it 
+[fidelity bond](./Bison-Wallet-Setup-Guide.md#fidelity-bonds), while lowering it 
 will reduce the amount required to renew your tier once the current bonds expire.
 
 # Reputation Score
@@ -60,7 +60,7 @@ will be penalized, with trading privileges eventually being completely suspended
 [revoked matches](#revoked-matches).
 
 A suspended account will require time-locking additional funds on a new
-[fidelity bond](./Bison%20Wallet%20Setup%20Guide.md#fidelity-bonds) to offset penalized tiers.
+[fidelity bond](./Bison-Wallet-Setup-Guide.md#fidelity-bonds) to offset penalized tiers.
 The DCRDEX scoring system has been designed to balance the need to deter intentional disruptions with the 
 reality of unreliable consumer networks and other such technical issues.
 
@@ -91,7 +91,7 @@ then click `Submit`.
 **NOTE:** If you just want to view the markets without being able to trade, 
 check the "No account" box. You will have an opportunity to create an identity later, but 
 if you are ready to trade follow the 
-[creating a DCRDEX Server account](./Bison%20Wallet%20Setup%20Guide.md#creating-a-dcrdex-server-account)
+[creating a DCRDEX Server account](./Bison-Wallet-Setup-Guide.md#creating-a-dcrdex-server-account)
 guide. If you already had an account with the newly added server, it'll be automatically discovered 
 and enabled, but you'll need to create fidelity bonds to enable trading with your account.
 

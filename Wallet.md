@@ -42,7 +42,7 @@ icon in the top-right of each asset.
 ## Creating a New Wallet
 
 If you wish to create additional wallets beyond those set up during the 
-[Quick Configuration](Quick%20Configuration), click the desired
+[Quick Configuration](Quick-Configuration), click the desired
 asset and click on the `Create Wallet` button. 
 
 <img src="./images/using-bison-wallet/wallets-create.png" width="1200" alt="">

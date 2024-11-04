@@ -41,7 +41,7 @@ Cancel orders can only be initiated by pressing the
 
 # Placing an Order
 
-Once the necessary fields in the [Submit Order](Trade#Submit%20Order) form have been populated, 
+Once the necessary fields in the [Submit Order](Trade#Submit-Order) form have been populated, 
 your order can be submitted by clicking the ``Place Order`` button.
 
 <img src="./images/using-bison-wallet/trade-placeorder.png" width="400" alt="">
@@ -278,6 +278,6 @@ details the process an order goes through once it's been matched:
 
 ---
 
-Next Section: [Market Making](Market%20Making)
+Next Section: [Market Making](Market-Making)
 
 [⤴  Back to Top](#top)

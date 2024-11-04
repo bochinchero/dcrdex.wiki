@@ -62,7 +62,7 @@ The Settings can be accessed by clicking the hamburger menu in the [header](#hea
 The Settings panel is where you can change Bison Wallet from dark to light mode,
 customize Fiat Exchange rate sources and configure desktop notifications. 
 You can also view your application seed, change your passphrase and
-[manage your DCRDEX accounts](Managing%20your%20DCRDEX%20Accounts).
+[manage your DCRDEX accounts](Managing-your-DCRDEX-Accounts).
 
 <img src="./images/using-bison-wallet/settings-panel.png" width="400" alt="">
 

@@ -27,13 +27,13 @@ in the `Restoration Seed` button and entering the seed backup phrase in the 12 w
 
 
 If you have previously exported DCRDEX accounts that you wish to restore, refer to the
-[Import DCRDEX Accounts](./Using%20BIson%20Wallet.md#import-dcrdex-account) section of this wiki.
+[Import DCRDEX Accounts](./Using-BIson-Wallet.md#import-dcrdex-account) section of this wiki.
 
 
 # Quick Configuration
 
-The Quick Configuration wizard lets you select which [native wallets](./Using%20BIson%20Wallet.md#native-wallet) 
-to create, you can always create them later in the [Wallet](./Using%20BIson%20Wallet.md#wallet) tab.
+The Quick Configuration wizard lets you select which [native wallets](./Using-BIson-Wallet.md#native-wallet) 
+to create, you can always create them later in the [Wallet](./Using-BIson-Wallet.md#wallet) tab.
 
 
 <img src="./images/setup-guide/quick-configuration.png" width="1200" alt="" >
@@ -52,7 +52,7 @@ panel
 
 # Backup Application Seed
 
-Once the selected [native wallets](./Using%20BIson%20Wallet.md#native-wallet) have been created as part 
+Once the selected [native wallets](./Using-BIson-Wallet.md#native-wallet) have been created as part 
 of the Quick Configuration wizard, a prompt will appear to backup your application seed. This seed is 
 used to restore your DCRDEX accounts and any native wallets - so keep it safe. 
 
@@ -102,7 +102,7 @@ NOT EVEN BISON WALLET OR DECRED DEVELOPERS!**_
 # Wallet Synchronization
 
 After the [Quick Configuration](#quick-configuration) wizard has been completed, the 
-[Wallet](./Using%20BIson%20Wallet.md#wallet) view will be displayed, the Block Synch indicator 
+[Wallet](./Using-BIson-Wallet.md#wallet) view will be displayed, the Block Synch indicator 
  on each wallet shows the progress as each blockchain is synchronized.
 
 
@@ -110,6 +110,6 @@ After the [Quick Configuration](#quick-configuration) wizard has been completed,
 
 ---
 
-Next Section: [Creating a DCRDEX Server Account](Creating%20a%20DCRDEX%20Server%20Account)
+Next Section: [Creating a DCRDEX Server Account](Creating-a-DCRDEX-Server-Account)
 
 [⤴  Back to Top](#top)
