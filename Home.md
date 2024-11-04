@@ -3,7 +3,8 @@
 
 This wiki provides documentation for Bison Wallet and DCRDEX users and developers.
 
-To get started, see the [Setup Guide](Setup%20Guide).
+For a step-by-step guide of the download, installation and configuration of Bison Wallet,
+see the [Getting Started](Getting%20Started.md) section.
 
 If you're a developer and interested in contributing, jump to the
 the [Development](./Development.md) section.

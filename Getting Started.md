@@ -1,8 +1,7 @@
-_Last updated for Bison Wallet v1.0.0._
 <a id="top"/>
 
-This guide covers the download, installation and initial configuration
-of Bison Wallet.
+This guide contains step-by-step instructions for downloading, installing
+and configuring Bison Wallet.
 
 - [Download and Install](Download%20and%20Install)
     - [Download](Download%20and%20Install#download)
@@ -15,9 +14,15 @@ of Bison Wallet.
     - [Restore Existing Seed](Quick%20Configuration#restore-existing-seed)
     - [Quick Configuration](Quick%20Configuration#quick-configuration)
     - [Backup Application Seed](Quick%20Configuration#backup-application-seed)
-    - [Wallet Synchronization](Quick%20Configuration#wallet-synchronization)]
+    - [Wallet Synchronization](Quick%20Configuration#wallet-synchronization)
 - [Creating a DCRDEX Server Account](Creating%20a%20DCRDEX%20Server%20Account)
     - [Create Account](Creating%20a%20DCRDEX%20Server%20Account#create-account)
     - [Fidelity Bonds](Creating%20a%20DCRDEX%20Server%20Account#fidelity-bonds)
         - [Pre-paid Bonds](Creating%20a%20DCRDEX%20Server%20Account#pre-paid-bonds)
     - [Bond Submission](Creating%20a%20DCRDEX%20Server%20Account#bond-submission)
+
+---
+
+Next Section: [Download and Install](Download%20and%20Install)
+
+[⤴  Back to Top](#top)

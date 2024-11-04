@@ -17,9 +17,9 @@ This guide describes the different views in Bison Wallet.
     - [Receive](#receive)
     - [Send](#send)
     - [Wallet Settings](#wallet-settings)
-      - [Common Parameters:](#common-parameters)
-      - [External Wallet Parameters:](#external-wallet-parameters)
-      - [Wallet Settings Functions:](#wallet-settings-functions)
+      - [Common Parameters](#common-parameters)
+      - [External Wallet Parameters](#external-wallet-parameters)
+      - [Wallet Settings Functions](#wallet-settings-functions)
   - [Fee Status](#fee-status)
   - [Transaction History](#transaction-history)
   - [Asset Markets](#asset-markets)
@@ -43,11 +43,6 @@ This guide describes the different views in Bison Wallet.
       - [Fee Details](#fee-details)
       - [Lot Size](#lot-size)
       - [Trade Execution](#trade-execution)
-        - [Funding](#funding)
-        - [Epoch](#epoch)
-        - [Matching](#matching)
-        - [Settlement](#settlement)
-        - [Revoked Matches](#revoked-matches)
     - [Trading Tier](#trading-tier)
     - [Reputation](#reputation)
     - [Your Orders](#your-orders)
@@ -73,6 +68,11 @@ This guide describes the different views in Bison Wallet.
     - [Forced Rescan](#forced-rescan)
     - [Full Reinitialize](#full-reinitialize)
 
+---
+
+Next Section: [Header](#header)
+
+[⤴  Back to Top](#top)
 
 This guide assumes you have already set up a Bison Wallet using the 
 [Bison Wallet Setup Guide](./Bison%20Wallet%20Setup%20Guide.md).
