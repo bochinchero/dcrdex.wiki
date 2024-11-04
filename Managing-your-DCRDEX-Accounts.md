@@ -14,7 +14,7 @@ _Last updated for Bison Wallet v1.0.0._
 ---
 
 Account Management is located in the `Registered Dexes` section of the 
-[Settings Panel](#settings-panel).
+[Settings Panel](Header#settings-panel).
 
 
 <img src="./images/using-bison-wallet/settings-registeredDEX.png" width="400" alt="">
@@ -29,7 +29,7 @@ In this example, it will be `dex.decred.org:7232 ⚙️`
 * **Target Tier:**  This is the target account tier you wish to maintain. 
 This is set to zero when **Auto Renew** is disabled.
 * **Actual Tier:** Reflects your account's current actual trading tier with the DCRDEX server,
-determined based on your active [bonds](./Bison-Wallet-Setup-Guide.md#fidelity-bonds) 
+determined based on your active [bonds](Creating-a-DCRDEX-Server-Account#fidelity-bonds) 
 and [reputation](#reputation-score) score.
 * **Penalties:** the number of tiers that are currently revoked due to low user score.
 * **Bonds Pending Refund:** expired bonds that are pending a refund transaction.
@@ -47,7 +47,7 @@ in normal trading activity and successfully completing matches.
 <img src="./images/using-bison-wallet/settings-changeTier.png" width="400" alt="">
 
 Increasing your tier will require locking additional funds in a
-[fidelity bond](./Bison-Wallet-Setup-Guide.md#fidelity-bonds), while lowering it 
+[fidelity bond](Creating-a-DCRDEX-Server-Account#fidelity-bonds), while lowering it 
 will reduce the amount required to renew your tier once the current bonds expire.
 
 # Reputation Score
@@ -55,10 +55,10 @@ will reduce the amount required to renew your tier once the current bonds expire
 Users are incentivized to respond with their preimage for their submitted orders and to complete 
 swaps as the match negotiation protocol specifies. If they fail to act as required, their account
 will be penalized, with trading privileges eventually being completely suspended after multiple
-[revoked matches](#revoked-matches).
+[revoked matches](Order-Management#revoked-matches).
 
 A suspended account will require time-locking additional funds on a new
-[fidelity bond](./Bison-Wallet-Setup-Guide.md#fidelity-bonds) to offset penalized tiers.
+[fidelity bond](Creating-a-DCRDEX-Server-Account#fidelity-bonds) to offset penalized tiers.
 The DCRDEX scoring system has been designed to balance the need to deter intentional disruptions with the 
 reality of unreliable consumer networks and other such technical issues.
 
@@ -76,7 +76,7 @@ Misbehaviour and failure to act on a trade will penalize your score depending on
 # Adding a new DCRDEX Server
 
 DCRDEX Servers can be added ocated in the `Registered Dexes` section of the 
-[Settings Panel](#settings-panel).
+[Settings Panel](Header#settings-panel).
 
 <img src="./images/using-bison-wallet/settings-addServer.png" width="400" alt="">
 
@@ -86,10 +86,12 @@ then click `Submit`.
 
 <img src="./images/using-bison-wallet/settings-addServer2.png" width="400" alt="">
 
-**NOTE:** If you just want to view the markets without being able to trade, 
+
+>[!NOTE] 
+> If you just want to view the markets without being able to trade, 
 check the "No account" box. You will have an opportunity to create an identity later, but 
 if you are ready to trade follow the 
-[creating a DCRDEX Server account](./Bison-Wallet-Setup-Guide.md#creating-a-dcrdex-server-account)
+[creating a DCRDEX Server account](Creating-a-DCRDEX-Server-Account)
 guide. If you already had an account with the newly added server, it'll be automatically discovered 
 and enabled, but you'll need to create fidelity bonds to enable trading with your account.
 
@@ -97,7 +99,7 @@ and enabled, but you'll need to create fidelity bonds to enable trading with you
 
 While Bison Wallet's native wallets can be restored from the application's seed,
 the DCRDEX server accounts bonds need to be backed up separately. This is done by
-navigating to each registered server's [Account Management](#managing-your-dcrdex-accounts)
+navigating to each registered server's [Account Management](Managing-your-DCRDEX-Accounts)
 panel and clicking the `Export Account` button.
 
 <img src="./images/using-bison-wallet/settings-exportAccount.png" width="400" alt="">
@@ -107,7 +109,7 @@ keep your exported account file safe.
 
 # Import DCRDEX Account
 
-An exported account can be imported by navigating to the [settings panel](#settings-panel)
+An exported account can be imported by navigating to the [settings panel](Header#settings-panel)
 and clicking the `Import Account` button.
 
 <img src="./images/using-bison-wallet/settings-importAccount.png" width="400" alt="">

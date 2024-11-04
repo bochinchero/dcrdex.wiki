@@ -1,4 +1,4 @@
-<a id="top"/>
+<a id="top"></a>
 
 _Last updated for Bison Wallet v1.0.0._
 
@@ -10,7 +10,9 @@ _Last updated for Bison Wallet v1.0.0._
 - [Language switching](#language-switching)
 - [Settings Panel](#settings-panel)
 
----
+
+This page is part of the [Using Bison Wallet](Using-Bison-Wallet) guide, it assumes you have already 
+set up a Bison Wallet using the [Getting Started Guide](Getting-Started).
 
 The Header is displayed at the top of the window, and it is used to access 
 the different features Bison Wallet offers.

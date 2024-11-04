@@ -1,4 +1,4 @@
-<a id="top"/>
+<a id="top"></a>
 
 _Last updated for Bison Wallet v1.0.0._
 
@@ -122,12 +122,12 @@ top right of the markets tab.
 
 It is recommended to export your DCRDEX account information whenever they are created since your bonds
 are not automatically restored from just the application seed, refer to the 
-[Export DCRDEX Account](Using-BIson-Wallet.md#export-dcrdex-account) section of this wiki for
+[Export DCRDEX Account](Managing-your-DCRDEX-Accounts#export-dcrdex-account) section of this wiki for
 more information.
 
 
 ---
 
-Next Section: [Using Bison Wallet]()
+Next Section: [Using Bison Wallet](Using-BIson-Wallet)
 
 [⤴ Back to Top](#top)

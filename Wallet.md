@@ -1,4 +1,4 @@
-<a id="top"/>
+<a id="top"></a>
 
 _Last updated for Bison Wallet v1.0.0._
 
@@ -30,6 +30,8 @@ _Last updated for Bison Wallet v1.0.0._
   - [RPC Provider Considerations](#rpc-provider-considerations)
   - [Custom RPC Provider List (partial)](#custom-rpc-provider-list-partial)
 
+This page is part of the [Using Bison Wallet](Using-Bison-Wallet) guide, it assumes you have already 
+set up a Bison Wallet using the [Getting Started Guide](Getting-Started).
 
 # Asset Selection
 
@@ -328,7 +330,7 @@ The recent activity section lists the recent order history for the specified ass
 <img src="./images/using-bison-wallet/wallets-activity.png" width="1200" alt="">
 
 Summary information for each order is displayed in the recent activity section. 
-The [Order Details](broken) view can be opened by clicking
+The [Order Details](Order-Management#order-details) view can be opened by clicking
 the <img src="./images/using-bison-wallet/button-link.png" width="20" alt=""> button. 
 
 <img src="./images/using-bison-wallet/wallets-activity2.png" width="1200" alt="">

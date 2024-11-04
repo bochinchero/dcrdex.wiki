@@ -1,10 +1,10 @@
-<a id="top"/>
+<a id="top"></a>
 
 _Last updated for Bison Wallet v1.0.0._
 
 This guide covers features and functions which are available in Bison Wallet.
 It assumes you have already ran through the steps outlined in the 
-[Getting Started](Getting-Started.md) guide.
+[Getting Started](Getting-Started) guide.
 
 - [Header](Header)
    - [Notifications Panel](Header#notifications-panel)

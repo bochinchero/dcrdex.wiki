@@ -1,5 +1,7 @@
+<a id="top"></a>
+
 _Last updated for Bison Wallet v1.0.0._
-<a id="top"/>
+
 
 **Contents**
 - [Download](#download)

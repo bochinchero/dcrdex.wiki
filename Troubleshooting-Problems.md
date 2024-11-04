@@ -5,10 +5,11 @@ _Last updated for Bison Wallet v1.0.0._
 > [!CAUTION]
 > Before starting any attempt at fixing a broken wallet, ensure you have your correct 
 12 word seed written down (preferably physically, on a piece of paper) and accessible,
-along with an [export of your DCRDEX server accounts](todo-export).
+along with an 
+> [export of your DCRDEX server accounts](Managing-your-DCRDEX-Accounts#export-dcrdex-account).
 >
 > If you have lost your seed, you are in serious danger of losing access to your funds 
-permanently - we recommend backing it up via the [Settings Panel](todo-settings).
+permanently - we recommend backing it up via the [Settings Panel](Header#settings-panel).
 
 **Contents**
 
@@ -46,7 +47,7 @@ _**NOTE:** This section of the is only applicable to Decred, Bitcoin and Litecoi
 
 In rare circumstances, your wallet may need to rescan the blockchain for missed transactions. 
 This is a process that can take several hours, depending on the number of transactions in the wallet.
-To rescan the wallet, open the [wallet settings](#wallet-settings) dialog and click the `Rescan` button. 
+To rescan the wallet, open the [wallet settings](Wallet#wallet-settings) dialog and click the `Rescan` button. 
 
 <img src="./images/using-bison-wallet/wallets-settings-rescan.png" width="400" alt="">
 
@@ -70,12 +71,12 @@ Note `btc` in the above message, and `wallet not found`.
 This may also say something about db corruption, or similar errors, which may also be addressed by
 recovering the wallet.
 
-In this case, the [Wallet View](#wallet-view) will still show the BTC wallet since it was previously 
+In this case, the [Wallet](wallet) will still show the BTC wallet since it was previously 
 configured, but it will not be synchronized and cannot be unlocked or connected.
 
 <img src="./images/using-bison-wallet/wallets-settings-recover-wallet.png" width="550" alt="">
 
-To recover the wallet, open the [wallet settings](#wallet-settings) for the affected wallet, and click the 
+To recover the wallet, open the [wallet settings](Wallet#wallet-settings) for the affected wallet, and click the 
 `Recover` button:
 
 <img src="./images/using-bison-wallet/wallets-settings-recover.png" width="400" alt="">
@@ -93,7 +94,7 @@ synchronizing:
 
 
 >[!CAUTION]
->The recommended procedure for rescanning is through the [Wallet Settings](#wallet-settings)
+>The recommended procedure for rescanning is through the [Wallet Settings](Wallet#wallet-settings)
 as described in the [Rescanning](#rescanning) section of this wiki.
 
 If you wish to force a rescan, you can do so by following these steps:
@@ -110,7 +111,7 @@ You will build that tool as described there and then run it on DEX's btc wallet.
 
 
 >[!CAUTION]
-> The recommended procedure for recovery is through the [Wallet Settings](#wallet-settings)
+> The recommended procedure for recovery is through the [Wallet Settings](Wallet#wallet-settings)
 as described in the [Recovery](#recovery) section of this wiki.
 
 In addition to reinitializing or rescanning the wallet.db files, you may also remove all of the chain data 
@@ -119,7 +120,7 @@ To do this, shutdown Bison Wallet and delete all the files in `assetdb/btc/mainn
 including `neutrino.db`, `reg_filter_headers.bin`, `block_headers.bin`, and `wallet.db`.  
 You may keep `peers.json` to help with bootstrapping when you restart, but it may be deleted too.
 
-Next, start Bison Wallet and go to the Wallet view, open [wallet settings](#wallet-settings) for the 
+Next, start Bison Wallet and go to the Wallet view, open [wallet settings](Wallet#wallet-settings) for the 
 affected wallet, and click `Recover` after ensuring it is currently showing the `Native` wallet option.
 
 ---

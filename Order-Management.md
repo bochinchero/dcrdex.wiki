@@ -17,6 +17,8 @@ _Last updated for Bison Wallet v1.0.0._
 - [Order History](#order-history)
 - [Order Details](#order-details)
 
+This page is part of the [Using Bison Wallet](Using-Bison-Wallet) guide, it assumes you have already 
+set up a Bison Wallet using the [Getting Started Guide](Getting-Started).
 
 # Order Types
 
@@ -37,7 +39,7 @@ which restricts it to being a taker order by only allowing a match when it is in
 * **Cancel Order:** A cancel order is used to remove an existing limit order from the order book. 
 Cancel orders can only be initiated by pressing the 
 *<img src="./images/using-bison-wallet/button-cancel.png" width="20" alt=""> button in the 
-[Your Orders](#your-orders) section or the [Order Details View](#order-details-view).
+[Your Orders](Trade#your-orders) section or the [Order Details](#order-details).
 
 # Placing an Order
 
@@ -67,7 +69,7 @@ DCRDEX does not collect any fees on the trades, but since all swap transactions
 occur on-chain and are created directly by the users, they will pay network
 transaction fees. Transaction fees vary based on how orders are matched. Fee
 estimates are shown during order submission, and the realized fees are displayed
-on the [order details](#order-details-view) view once the trade settles.
+on the [order details](#order-details) view once the trade settles.
 
 
 The fee details screen indicates the best and worst-case settlement fee estimates
@@ -123,7 +125,7 @@ which are not booked, are only briefly locked until the swap transaction is broa
 An important concept in DCRDEX is that newly submitted orders are processed in short time intervals called 
 epochs, typically around 10 seconds, though the exact duration is configured server-side for each market.
 When a valid order is received by the server, it enters an epoch order pool, where it awaits matching or 
-booking. This approach is further detailed in the DCRDEX specification. In the [Your Orders](#your-orders) 
+booking. This approach is further detailed in the DCRDEX specification. In the [Your Orders](Trade#your-orders) 
 section, the status of such orders appears as "epoch" until they are either booked or matched at 
 the end of the epoch.
 
@@ -141,7 +143,7 @@ called a **preimage**, which must correspond to another value that was provided 
 submitted called the **commitment**. This is done automatically by Bison Wallet, requiring no action from the user.
 
 If an order fails to match with another order, it will become either **booked** or **executed** with no 
-part of the order filled. The [Your Orders](#your-orders) section displays the current status and remaining 
+part of the order filled. The [Your Orders](Trade#your-orders) section displays the current status and remaining 
 quantity of each of a user's orders. If an order does match with another trade order, the order status will become
 **settling**, and atomic swap negotiation begins. A cancel order may also fail to match if another trade 
 matches with the targeted order first, or it may match after the targeted order is partially filled in the same epoch.
@@ -201,13 +203,13 @@ matched but not settled.
 
 # Order History
 
-The Order History can be accessed by clicking the hamburger menu in the [header](#header).
+The Order History can be accessed by clicking the hamburger menu in the [header](Header).
 
 <img src="./images/using-bison-wallet/header-hamburger.png" width="400" alt="">
 
 The Order History view displays summary information for each of your previously submitted orders
 across any connected DCRDEX servers. Filtering options are available on the left side
-of the screen. The [Order Details](#order-details-view) view can be opened by clicking
+of the screen. The [Order Details](#order-details) view can be opened by clicking
 the <img src="./images/using-bison-wallet/button-link.png" width="20" alt="">
 button on any order. 
 
