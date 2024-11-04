@@ -1,5 +1,6 @@
-# <img src="./images/logo_wide_v2.svg" alt="DCRDEX" width="456">
+<img src="./images/logo_wide_v2.svg" alt="DCRDEX" width="456">
 
+---
 
 This wiki provides documentation for Bison Wallet and DCRDEX users and developers.
 
