@@ -12,7 +12,7 @@
 - [Using Bison Wallet](Using-BIson-Wallet)
   - [Header](Header)
     - [Notifications Panel](Header#notifications-panel)
-    - [Language switching](Header#language-switching)
+    - [Language Switching](Header#language-switching)
     - [Settings Panel](Header#settings-panel)
   - [Wallet](Wallet)
     - [Creating a new Wallet](Wallet#creating-a-new-wallet)
