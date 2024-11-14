@@ -280,6 +280,6 @@ details the process an order goes through once it's been matched:
 
 ---
 
-Next Section: [Market Making](Market-Making)
+Next Section: [Managing your DCRDEX Accounts](Managing-your-DCRDEX-Accounts)
 
 [⤴  Back to Top](#top)

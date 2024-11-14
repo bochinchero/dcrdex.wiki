@@ -44,8 +44,6 @@
       - [Trade Execution](Order-Management#trade-execution)
     - [Order History](Order-Management#order-history)
     - [Order Details](Order-Management#order-details)
-  - [Market Making](Market-Making)
-    - []()
   - [Managing your DCRDEX Accounts](Managing-your-DCRDEX-Accounts)
     - [Changing Trading Tier](Managing-your-DCRDEX-Accounts#changing-trading-tier)
     - [Reputation Score](Managing-your-DCRDEX-Accounts#reputation-score)
