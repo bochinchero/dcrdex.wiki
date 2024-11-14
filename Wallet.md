@@ -14,18 +14,18 @@ _Last updated for Bison Wallet v1.0.0._
   - [Receive](#receive)
   - [Send](#send)
   - [Wallet Settings](#wallet-settings)
-  - [Common Parameters](#common-parameters)
-  - [External Wallet Parameters](#external-wallet-parameters)
-  - [Wallet Settings Functions](#wallet-settings-functions)
+    - [Common Parameters](#common-parameters)
+    - [External Wallet Parameters](#external-wallet-parameters)
+    - [Wallet Settings Functions](#wallet-settings-functions)
 - [Fee Status](#fee-status)
 - [Transaction History](#transaction-history)
 - [Asset Markets](#asset-markets)
 - [Recent Activity](#recent-activity)
 - [Asset-Specific Features](#asset-specific-features)
   - [Decred](#decred)
-  - [Privacy](#privacy)
-  - [Staking](#staking)
-  - [Voting Preferences](#voting-preferences)
+    - [Privacy](#privacy)
+    - [Staking](#staking)
+    - [Voting Preferences](#voting-preferences)
 - [RPC Providers for EVM-Compatible Networks](#rpc-providers-for-evm-compatible-networks)
   - [RPC Provider Considerations](#rpc-provider-considerations)
   - [Custom RPC Provider List (partial)](#custom-rpc-provider-list-partial)
@@ -354,7 +354,7 @@ be inferred from publicly available data.
 
 Decred's StakeShuffle is particularly powerful because Decred wallets integrate privacy with staking, facilitating a 
 consistently large anonymity set—an essential feature for privacy. Privacy is completely optional and can be disabled at
-any time. While there are increased transaction fees associated with using privacy features, these fees have 
+any time. While there are increased transaction fees associated with using Decred's privacy features, these fees have 
 historically been relatively negligible.
 
 The StakeShuffle mixing process is fully decentralized, with coordination handled peer-to-peer by full nodes in the 

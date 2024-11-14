@@ -2,9 +2,8 @@
 
 _Last updated for Bison Wallet v1.0.0._
 
-This guide covers features and functions which are available in Bison Wallet.
-It assumes you have already ran through the steps outlined in the 
-[Getting Started](Getting-Started) guide.
+This guide covers features and functions which are available in Bison Wallet. it assumes you 
+have already set up a Bison Wallet using the [Getting Started Guide](Getting-Started).
 
 - [Header](Header)
    - [Notifications Panel](Header#notifications-panel)
