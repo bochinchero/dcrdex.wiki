@@ -7,7 +7,7 @@ _Last updated for Bison Wallet v1.0.0._
 - [Notifications Panel](#notifications-panel)
   - [Notifications Tab](#notifications-tab)
   - [Recent Activity Tab](#recent-activity-tab)
-- [Language switching](#language-switching)
+- [Language Switching](#language-switching)
 - [Settings Panel](#settings-panel)
 
 
@@ -41,7 +41,7 @@ The Recent Activity tab displays lower severity notifications that are not persi
 
 <img src="./images/using-bison-wallet/notifications-poke.png" width="400" alt="">
 
-# Language switching
+# Language Switching
 
 Language Switching can be accessed by clicking the hamburger menu in the [header](#header).
 

@@ -98,13 +98,14 @@ SPV wallets.
 Bitcoin Core and most wallets based on it support block pruning, which can reduce blockchain storage to just a few 
 gigabytes instead of the full blockchain size. However, a larger storage allocation is recommended to avoid full 
 reindexing if the wallet is used infrequently. Additionally, for accurate network fee estimates, the full node 
-should remain running for several blocks.
+should remain running for several blocks before placing any orders.
 
 
 <img src="./images/using-bison-wallet/wallet-create-LTC-Core.png" width="400" alt="">
 
-The rest of this section will walk through the configuration of a Litecoin Core wallet for illustrative 
-purposes. Some steps may differ depending on the asset.
+> [!NOTE]
+> The following section provides a step-by-step guide for configuring a Litecoin Core  wallet as an example. 
+Please note that some steps may vary if you are using a different network.
 
 Some manual configuration of the full node's RPC server is also required. This can be done via command line parameters
 or by editing the configuration file (e.g., `bitcoin.conf`, `litecoin.conf`, etc.), adding the following lines,
@@ -136,14 +137,15 @@ topic in the
 [Decred Documentation](https://docs.decred.org/wallets/spv/#how-is-this-different-from-a-light-wallet). 
 
 The Electrum option in Bison Wallet is less mature and provides less privacy than the full node or native wallets. 
-The rest of this section will walk through the configuration of a Litecoin Electrum wallet for illustrative 
-purposes. Some steps may differ depending on the asset.
+
+> [!NOTE]
+> The following section provides a step-by-step guide for configuring a Litecoin Electrum wallet as an example. 
+Please note that some steps may vary if you are using a different network.
 
 <img src="./images/using-bison-wallet/wallet-create-LTC-Electrum.png" width="400" alt="">
 
 Some manual configuration of the Electrum wallet's RPC server is also necessary, this can be done via 
-[CLI](https://electrum.readthedocs.io/en/latest/jsonrpc.html) or, using the console in the GUI:
-
+[CLI](https://electrum.readthedocs.io/en/latest/jsonrpc.html) or, using the console in the GUI. 
 From the menu bar in the Electrum wallet, click ``View > Show Console`` and enter the following commands, 
 replacing the values as required:
 

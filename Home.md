@@ -89,18 +89,18 @@ wallet, (2) an external full node wallet, or (3) an Electrum-based wallet.
 Consult the following table for a summary of wallet support. If there is a
 checkmark in the "native" column, no external software is required.
 
-| Coin         | native | full node                                                   | Electrum                                                      | notes                                                |
-|--------------|--------|-------------------------------------------------------------|---------------------------------------------------------------|------------------------------------------------------|
-| Bitcoin      | ✓      | [v27.0](https://bitcoincore.org/en/download/)               | [v4.5.5](https://electrum.org/)                               |                                                      |
-| Decred       | ✓      | [v2.0.3](https://github.com/decred/decred-release/releases) | x                                                             |                                                      |
-| Ethereum     | ✓      | geth IPC/http/ws                                            | N/A                                                           | see <https://github.com/decred/dcrdex/wiki/Ethereum> |
-| Polygon      | ✓      |                                                             | N/A                                                           |                                                      |
-| Litecoin     | ✓      | [v0.21.2.1](https://litecoin.org/)                          | [v4.2.2](https://electrum-ltc.org/)                           |                                                      |
-| Bitcoin Cash | ✓      | [v27.0.0](https://bitcoincashnode.org/)                     | x                                                             | use only Bitcoin Cash Node for full node             |
-| Dogecoin     | x      | [v1.14.7.0](https://dogecoin.com/)                          | x                                                             |                                                      |
-| Zcash        | x      | [v5.4.2](https://z.cash/download/)                          | x                                                             |                                                      |
-| Dash         | x      | [v20.1.1](https://github.com/dashpay/dash/releases)         | x                                                             |                                                      |
-| Firo         | x      | [v0.14.13.3](https://github.com/firoorg/firo/releases)      | [v4.1.5.5](https://github.com/firoorg/electrum-firo/releases) |                                                      |
+| Coin         | native | full node                                                   | Electrum                                                      | notes                                                                                             |
+|--------------|--------|-------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| Bitcoin      | ✓      | [v27.0](https://bitcoincore.org/en/download/)               | [v4.5.5](https://electrum.org/)                               |                                                                                                   |
+| Decred       | ✓      | [v2.0.3](https://github.com/decred/decred-release/releases) | x                                                             |                                                                                                   |
+| Ethereum     | ✓      | geth IPC/http/ws                                            | N/A                                                           | see [RPC Providers for EVM-Compatible Networks](Wallet#rpc-providers-for-evm-compatible-networks) |
+| Polygon      | ✓      | <span style="color:yellow">???????</span>.                  | N/A                                                           | see [RPC Providers for EVM-Compatible Networks](Wallet#rpc-providers-for-evm-compatible-networks) |
+| Litecoin     | ✓      | [v0.21.2.1](https://litecoin.org/)                          | [v4.2.2](https://electrum-ltc.org/)                           |                                                                                                   |
+| Bitcoin Cash | ✓      | [v27.0.0](https://bitcoincashnode.org/)                     | x                                                             | use only Bitcoin Cash Node for full node                                                          |
+| Dogecoin     | x      | [v1.14.7.0](https://dogecoin.com/)                          | x                                                             |                                                                                                   |
+| Zcash        | x      | [v5.4.2](https://z.cash/download/)                          | x                                                             |                                                                                                   |
+| Dash         | x      | [v20.1.1](https://github.com/dashpay/dash/releases)         | x                                                             |                                                                                                   |
+| Firo         | x      | [v0.14.13.3](https://github.com/firoorg/firo/releases)      | [v4.1.5.5](https://github.com/firoorg/electrum-firo/releases) |                                                                                                   |
 
 
 # Project History

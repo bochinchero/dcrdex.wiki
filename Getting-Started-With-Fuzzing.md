@@ -1,3 +1,4 @@
+<a id="top"></a>
 # Getting Started With Fuzzing
 
 Go started supporting fuzzing in its standard toolchain [beginning in Go 1.18](https://go.dev/doc/fuzz/). Fuzzing is a type of automated testing which continuously manipulates inputs to a program to find issues such as panics or bugs. These semi-random data mutations can discover new code coverage that existing unit tests may miss, and uncover edge case bugs which would otherwise go unnoticed. Since fuzzing can reach these edge cases, fuzz testing is particularly valuable for finding security exploits and vulnerabilities.
@@ -157,3 +158,7 @@ To convert seed corpus from another file or directory to Go fuzzing corpus forma
 - [Go Fuzz Design Draft](https://go.googlesource.com/proposal/+/master/design/draft-fuzzing.md)
 - [A Good Fuzz Target](https://github.com/google/fuzzing/blob/master/docs/good-fuzz-target.md)
 - [Glossary](https://go.dev/doc/fuzz/#Glossary:~:text=Proposal-,Glossary,-corpus-entry%3A)
+
+---
+
+[⤴  Back to Top](#top)
