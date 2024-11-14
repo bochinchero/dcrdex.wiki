@@ -14,6 +14,7 @@ Check out these wiki pages for more information.
 
 - [Contribution Guide](Contribution-Guide)
 - [DCRDEX Specification](https://github.com/decred/dcrdex/blob/master/spec/README.mediawiki)
+- [Client control API](Client-control-API)
 - [Integrating New Assets](Integrating-New-Assets)
 - [Simnet Testing](Simnet-Testing) - Recommended for development.
 - [Testnet Testing](Testnet-Testing) - Recommended for poking around.
