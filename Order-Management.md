@@ -38,7 +38,7 @@ which restricts it to being a taker order by only allowing a match when it is in
 
 * **Cancel Order:** A cancel order is used to remove an existing limit order from the order book. 
 Cancel orders can only be initiated by pressing the 
-*<img src="./images/using-bison-wallet/button-cancel.png" width="20" alt=""> button in the 
+<img src="./images/using-bison-wallet/button-cancel.png" width="20" alt=""> button in the 
 [Your Orders](Trade#your-orders) section or the [Order Details](#order-details).
 
 # Placing an Order
@@ -169,6 +169,7 @@ This is the end of the process for the maker, as the redemption spends the taker
 address controlled by the maker. The server relays the maker's redeem data to the taker, and the 
 **taker redeems** immediately, ending the swap.
 
+Read more about atomic swaps in the [Decred Documentation](https://docs.decred.org/advanced/atomic-swap/).
 
 ## Revoked Matches
 

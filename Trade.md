@@ -28,7 +28,7 @@ last price, and 24-hour percentage changes.
 # Order Book
 
 The order book panel displays active buy and sell orders for the selected market, showing rate and 
-quantities ordered by level. It’s split into "Bids" (buy orders) and "Asks" (sell orders).
+quantities ordered by level. It’s split into ``Bids`` (buy orders) and ``Asks`` (sell orders).
 
 <img src="./images/using-bison-wallet/trade-orderbook.png" width="1200" alt="">
 

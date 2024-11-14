@@ -57,6 +57,8 @@
       - [Recovery](Troubleshooting-Problems#recovery)
       - [Forced Rescan](Troubleshooting-Problems#forced-rescan)
       - [Full Reinitialize](Troubleshooting-Problems#full-reinitialize)
+  - Advanced
+    - [Client control API](Client-control-API)
   - [Development & Contributing](Development-and-Contributing)
     - [Contribution Guide](Contribution-Guide)
     - [DCRDEX Specification](https://github.com/decred/dcrdex/blob/master/spec/README.mediawiki)

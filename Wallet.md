@@ -9,7 +9,7 @@ _Last updated for Bison Wallet v1.0.0._
     - [Native Wallet](#native-wallet)
     - [External Wallet](#external-wallet)
       - [Full Node](#full-node)
-    - [Electrum](#electrum)
+      - [Electrum](#electrum)
 - [Wallet Details](#wallet-details)
   - [Receive](#receive)
   - [Send](#send)
@@ -138,11 +138,11 @@ topic in the
 
 The Electrum option in Bison Wallet is less mature and provides less privacy than the full node or native wallets. 
 
+<img src="./images/using-bison-wallet/wallet-create-LTC-Electrum.png" width="400" alt="">
+
 > [!NOTE]
 > The following section provides a step-by-step guide for configuring a Litecoin Electrum wallet as an example. 
 Please note that some steps may vary if you are using a different network.
-
-<img src="./images/using-bison-wallet/wallet-create-LTC-Electrum.png" width="400" alt="">
 
 Some manual configuration of the Electrum wallet's RPC server is also necessary, this can be done via 
 [CLI](https://electrum.readthedocs.io/en/latest/jsonrpc.html) or, using the console in the GUI. 
