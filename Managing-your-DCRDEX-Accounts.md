@@ -34,9 +34,9 @@ determined based on your active [bonds](Creating-a-DCRDEX-Server-Account#fidelit
 and [reputation](#reputation-score) score.
 * **Penalties:** the number of tiers that are currently revoked due to low user score.
 * **Bonds Pending Refund:** expired bonds that are pending a refund transaction.
-* **Auto Reneww:** enable automatic bond renewal for the selected target tier.
+* **Auto Renew:** enable automatic bond renewal for the selected target tier.
 * **Penalty Comps:** enable posting additional bonds to offset penalized tiers.
-* **Reputation:** current [reputation](#reputation-score) score for the associated DCRDEX server account.
+* **Score:** current [reputation](#reputation-score) score for the associated DCRDEX server account.
 
 # Changing Trading Tier
 
@@ -81,7 +81,7 @@ DCRDEX Servers can be added in the `Registered Dexes` section of the
 
 <img src="./images/using-bison-wallet/settings-addServer.png" width="400" alt="">
 
-The `Add a DCRDEX Server` form will be displayed. Enter the address a known DCRDEX server 
+The `Add a DCRDEX Server` form will be displayed. Enter the address of a known DCRDEX server 
 that you would like to use, and select the  associated TLS file after clicking on `add a file`,
 then click `Submit`.
 
