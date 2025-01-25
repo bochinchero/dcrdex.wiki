@@ -19,6 +19,7 @@ permanently - we recommend backing it up via the [Settings Panel](Header#setting
   - [Recovery](#recovery)
   - [Forced Rescan](#forced-rescan)
   - [Full Reinitialize](#full-reinitialize)
+  - [Private Key Export](#native-wallet-export)
 
 # Location of Application and Log files
 
@@ -124,18 +125,19 @@ You may keep `peers.json` to help with bootstrapping when you restart, but it ma
 Next, start Bison Wallet and go to the Wallet view, open [wallet settings](Wallet#wallet-settings) for the 
 affected wallet, and click `Recover` after ensuring it is currently showing the `Native` wallet option.
 
-## Unsupported chain/token fund recovery
+## Private Key Export
 
 >[!NOTE] 
 > This section of the wiki is only applicable to Ethereum and Polygon wallets.
 
-If you have accidentally sent funds to Bison Wallet on an unsupported chain (e.g. a token on Avalanche instead of Polygon), these can be recovered by exporting the receiving wallet's raw private key and importing into an external wallet that supports raw private keys for the receiving chain.
+If you have accidentally sent funds to Bison Wallet on an unsupported chain (e.g. a token on Avalanche instead of Polygon), these can be recovered by exporting the receiving wallet's raw private key and importing into an external wallet.
 
 >[!CAUTION]
-> Make sure nobody else can see your screen. If anyone gets access to the wallet seed, they will be able to steal all of your funds.
-> Using an externally restored wallet while you have active trades running in the DEX could result in failed trades and **LOST FUNDS**. It is recommended that you do not export your wallet unless you are an experienced user and you know what are doing.
+> **Make sure nobody else can see your screen. If anyone gets access to the wallet seed, they will be able to steal all of your funds.**
+> Using an externally restored wallet while you have active trades running in the DEX could result in failed trades and **LOST FUNDS**. 
+> It is recommended that you do not export your wallet unless you are an experienced user and you know what are doing.
 
-To export the wallet's private key, open the [wallet settings](Wallet#wallet-settings) for the receiving wallet, and click the `Export` button:
+To export the wallet's private key, open the [wallet settings](Wallet#wallet-settings) for the receiving wallet, and click the `Export Wallet` button:
 
 <img src="./images/using-bison-wallet/wallets-settings-export.png" width="400" alt="">
 
